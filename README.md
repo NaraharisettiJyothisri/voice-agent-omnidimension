@@ -20,9 +20,11 @@ An AI-powered conversational voice assistant built using Omnidimension that enab
 
 To build an intelligent voice assistant that can understand user queries and provide meaningful conversational responses.
 
-## 🔗 Live Demo
 
-https://www.omnidim.io/customer/ai-voice-agent-using-omnidimension-4472
+📌 Note
+
+This project was built using the Omnidimension platform as an AI tool project and is intended for learning, experimentation, and portfolio demonstration purposes.
+
 
 ## 👩‍💻 Author
 
